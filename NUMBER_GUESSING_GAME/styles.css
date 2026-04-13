@@ -55,7 +55,7 @@ body{
 
 .buttons:hover{
     transform:scale(1.05);
-    background-color: rgb(3, 189, 189);
+    background-color: #0ccf57;
 }
 
 .buttons:active{
