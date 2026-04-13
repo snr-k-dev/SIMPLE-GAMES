@@ -42,17 +42,24 @@ body{
 }
 
 .buttons{
-    border-radius:5px;
-    margin:5px;
+    border-radius:8px;
+    margin:10px 5px 0;
     padding:10px 20px;
-    transition:0.3s;
+    transition:all 0.3s;
     font-size:1.12em;
+    cursor:pointer;
+    border:none;
+    background-color:#0a8f3c;
+    font-size:1em;
 }
 
 .buttons:hover{
-    cursor:pointer;
-    transform:scale(1.03);
-    background-color: teal;
+    transform:scale(1.05);
+    background-color: rgb(3, 189, 189);
+}
+
+.buttons:active{
+    transform:scale(0.9);
 }
 
 #submitButton{
