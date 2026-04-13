@@ -2,7 +2,7 @@
 body{
     margin:0;
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #034d05, #046306);
+    background: linear-gradient(90deg, red, blue);    
     color: white;
 }
 
