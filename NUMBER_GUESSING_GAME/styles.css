@@ -1,12 +1,20 @@
 #usernumber{
-    width:175px;   
-    background-color: grey;
+    width: 300px;   
+    background-color: darkslategrey;
     color:white;
     margin:5px;
+    padding:30px;
+    border-radius: 10px;
+
 }
 #usernumber::placeholder{
     color:white;
     opacity:1;
+    text-align: center;
+    font-size:1.5em;
+}
+hr{
+    background-color: goldenrod;
 }
 
 h1{
@@ -18,15 +26,38 @@ h1{
     display:flex;
     justify-content: center;
     align-items: center;
-    height:50vh;
+    height:100vh;
     flex-direction: column;
 }
 
 body{
-    background-color: rgb(78, 75, 75);
+    background-color: #046306;
 }
 
 .buttons{
     border-radius:5px;
     margin:5px;
+    padding:10px 20px;
+    transition:0.3s;
+    font-size:1.12em;
+}
+
+.buttons:hover{
+    cursor:pointer;
+    transform:scale(1.03);
+    background-color: teal;
+}
+
+#submitButton{
+    margin-top:10px;
+    margin-bottom:2.5px;
+}
+#refresh{
+    margin-top:2.5px;
+    margin-bottom:10px;
+}
+#p1{
+    text-align: center;
+    font-size:1.5em;
+    background-color: lightblue;
 }
