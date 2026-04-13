@@ -35,10 +35,12 @@ submitButton.onclick=function(){
                 p1.textContent=`${guess} is too high, try again `;
                 break
             default:
-                p1.textContent=`You are correct.${guess} was the answer. It took you ${attempts} attempts`;
+                p1.textContent=`You are correct. ${guess} was the answer. It took you ${attempts} attempts`;
+                answer=Math.floor(Math.random()*(maxNumber-minNumber+1))+minNumber;
                 break 
         }
     }  
+attempts++
 inputTextBox.value=''
 inputTextBox.focus() 
 }
