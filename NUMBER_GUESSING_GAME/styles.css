@@ -1,94 +1,63 @@
-/* RESET / BASE */
-body{
-    margin:0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(90deg, red, blue);    
-    color: white;
+#usernumber{
+    width: 300px;   
+    background-color: darkslategrey;
+    color:white;
+    margin:5px;
+    padding:30px;
+    border-radius: 10px;
+
+}
+#usernumber::placeholder{
+    color:white;
+    opacity:1;
+    text-align: center;
+    font-size:1.5em;
+}
+hr{
+    background-color: goldenrod;
 }
 
-/* MAIN CONTAINER (CARD) */
+h1{
+    text-align:center;
+    color:white;
+}
+
 #myDiv{
     display:flex;
-    justify-content:center;
-    align-items:center;
+    justify-content: center;
+    align-items: center;
     height:100vh;
+    flex-direction: column;
 }
 
-#myDiv > div{
-    background-color: rgba(0, 0, 0, 0.25);
-    padding:40px;
-    border-radius:20px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-    display:flex;
-    flex-direction:column;
-    align-items:center;
+body{
+    background-color: #046306;
 }
 
-/* TITLE */
-h1{
-    margin-bottom:20px;
-    font-size:2em;
-}
-
-/* INPUT */
-#usernumber{
-    width:260px;
-    padding:12px 15px;
-    border-radius:10px;
-    border:none;
-    outline:none;
-    background-color:#1f3f3f;
-    color:white;
-    font-size:1.2em;
-    text-align:center;
-    transition:0.25s;
-}
-
-#usernumber::placeholder{
-    color:#cfd8dc;
-    font-size:1em;
-}
-
-#usernumber:focus{
-    background-color:#2b5c5c;
-    box-shadow:0 0 8px rgba(0,255,150,0.4);
-}
-
-/* BUTTONS */
 .buttons{
-    margin:10px 5px 0 5px;
+    border-radius:5px;
+    margin:5px;
     padding:10px 20px;
-    border:none;
-    border-radius:8px;
-    background-color:#0a8f3c;
-    color:white;
-    font-size:1em;
-    cursor:pointer;
-    transition: all 0.2s ease;
+    transition:0.3s;
+    font-size:1.12em;
 }
 
 .buttons:hover{
-    transform:scale(1.05);
-    background-color:#0ccf57;
+    cursor:pointer;
+    transform:scale(1.03);
+    background-color: teal;
 }
 
-.buttons:active{
-    transform:scale(0.98);
+#submitButton{
+    margin-top:10px;
+    margin-bottom:2.5px;
 }
-
-/* RESULT TEXT */
+#refresh{
+    margin-top:2.5px;
+    margin-bottom:10px;
+}
 #p1{
-    margin-top:20px;
-    font-size:1.4em;
-    text-align:center;
-    min-height:30px;
-}
-
-/* HORIZONTAL RULE */
-hr{
-    width:100%;
-    border:none;
-    height:2px;
-    background: linear-gradient(to right, transparent, #00ff99, transparent);
-    margin:20px 0;
+    text-align: center;
+    font-size:1.5em;
+    background-color: lightblue;
 }
