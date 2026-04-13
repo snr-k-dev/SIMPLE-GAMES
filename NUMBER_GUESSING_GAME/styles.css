@@ -1,8 +1,32 @@
 #usernumber{
-    width:175px;
-    
+    width:175px;   
+    background-color: grey;
+    color:white;
+    margin:5px;
+}
+#usernumber::placeholder{
+    color:white;
+    opacity:1;
 }
 
 h1{
     text-align:center;
+    color:white;
+}
+
+#myDiv{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:50vh;
+    flex-direction: column;
+}
+
+body{
+    background-color: rgb(78, 75, 75);
+}
+
+.buttons{
+    border-radius:5px;
+    margin:5px;
 }
