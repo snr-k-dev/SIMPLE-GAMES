@@ -1,6 +1,7 @@
 const inputTextBox=document.getElementById('usernumber');
 const submitButton=document.getElementById('submitButton');
 const p1=document.getElementById('p1')
+const refresh=document.getElementById('refresh');
 
 const minNumber=1;
 const maxNumber=100;
@@ -40,7 +41,14 @@ submitButton.onclick=function(){
                 break 
         }
     }  
-attempts++
-inputTextBox.value=''
-inputTextBox.focus() 
+attempts++;
+inputTextBox.value='';
+inputTextBox.focus() ;
+}
+
+refresh.onclick=function(){
+    answer=Math.floor(Math.random()*(maxNumber-minNumber +1))+minNumber;
+    inputTextBox.value='';
+    inputTextBox.focus();
+    p1.textContent=''
 }
