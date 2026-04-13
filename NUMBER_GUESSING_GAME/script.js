@@ -51,4 +51,5 @@ refresh.onclick=function(){
     inputTextBox.value='';
     inputTextBox.focus();
     p1.textContent=''
+    attempts=0;
 }
