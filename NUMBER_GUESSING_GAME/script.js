@@ -21,8 +21,25 @@ submitButton.onclick=function(){
     }
     else{
         Number(guess)
+        switch(true){
+            case (guess>maxNumber):
+                p1.textContent=`Please input a number less than or equal to ${maxNumber}`;
+                break
+            case (guess<minNumber):
+                p1.textContent=`Please input a number greater than or equal to ${minNumber}`;
+                break
+            case (guess>minNumber && guess<answer):
+                p1.textContent=`${guess} is too low, try again`;
+                break
+            case (guess<maxNumber && guess>answer):
+                p1.textContent=`${guess} is too low, try again `;
+                break
+            default:
+                p1.textContent=`You are correct.${guess} was the answer`;
+                break 
+        }
     }
 
-    guess.text
+
     
 }
