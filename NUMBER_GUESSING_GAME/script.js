@@ -4,7 +4,7 @@ const p1=document.getElementById('p1')
 
 const minNumber=1;
 const maxNumber=100;
-const answer=Math.floor(Math.random()*(maxNumber-minNumber+1))+minNumber;
+let answer=Math.floor(Math.random()*(maxNumber-minNumber+1))+minNumber;
 let guess;
 let attempts=0;
 let running=true;
@@ -20,7 +20,7 @@ submitButton.onclick=function(){
         p1.textContent=`${guess} is not a number`;
     }
     else{
-        Number(guess)
+        guess=Number(guess)
         switch(true){
             case (guess>maxNumber):
                 p1.textContent=`Please input a number less than or equal to ${maxNumber}`;
@@ -28,18 +28,17 @@ submitButton.onclick=function(){
             case (guess<minNumber):
                 p1.textContent=`Please input a number greater than or equal to ${minNumber}`;
                 break
-            case (guess>minNumber && guess<answer):
+            case (guess<answer):
                 p1.textContent=`${guess} is too low, try again`;
                 break
-            case (guess<maxNumber && guess>answer):
-                p1.textContent=`${guess} is too low, try again `;
+            case (guess>answer):
+                p1.textContent=`${guess} is too high, try again `;
                 break
             default:
-                p1.textContent=`You are correct.${guess} was the answer`;
+                p1.textContent=`You are correct.${guess} was the answer. It took you ${attempts} attempts`;
                 break 
         }
-    }
-
-
-    
+    }  
+inputTextBox.value=''
+inputTextBox.focus() 
 }
