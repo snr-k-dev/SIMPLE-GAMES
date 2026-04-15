@@ -15,6 +15,6 @@ rollButton.onclick=function(){
     }
 
     resultDiv.textContent=`dice: ${values.join(', ')}`;
-    imagesDiv.innerHTML=images.join('  ');
+    imagesDiv.innerHTML=images.join('');
 
 }

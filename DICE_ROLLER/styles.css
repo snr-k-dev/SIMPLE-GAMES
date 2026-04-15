@@ -54,3 +54,12 @@ hr{
 #dice:focus{
     background-color:white;
 }
+
+#result{
+    margin:25px;
+}
+
+#images img{
+    margin:5px;
+    width:150px;
+}
