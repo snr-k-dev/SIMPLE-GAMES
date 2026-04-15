@@ -11,7 +11,8 @@ rollButton.onclick=function(){
     for(let i=0; i<numberOfDice;i++){
         let randomNumber=Math.floor(Math.random()*6)+1;
         values.push(randomNumber);
+        images.push(`<img src="DICE_IMAGES/dice-${randomNumber}-red.jpg" alt=dice with ${randomNumber}`)
     }
-    console.log(values)
+
 
 }
