@@ -1,4 +1,17 @@
 const inputTextBox=document.getElementById('dice');
 const rollButton=document.getElementById('rollButton');
 const resetButton=document.getElementById('resetButton');
-let numberOfDice=inputTextBox.value;
+const resultDiv=document.getElementById('result');
+const imagesDiv=document.getElementById('images');
+
+rollButton.onclick=function(){
+    let numberOfDice=inputTextBox.value;
+    let values=[];
+    let images=[];
+    for(let i=0; i<numberOfDice;i++){
+        let randomNumber=Math.floor(Math.random()*6)+1;
+        values.push(randomNumber);
+    }
+    console.log(values)
+
+}
