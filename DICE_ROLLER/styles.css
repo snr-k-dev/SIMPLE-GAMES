@@ -9,3 +9,12 @@ body{
     text-align: center;
     margin:auto;
 }
+
+hr{
+    width:100%;
+    border:none;
+    height:2px;
+    background:linear-gradient(to right ,transparent, black ,transparent);
+    margin:20px 0px;
+
+}
