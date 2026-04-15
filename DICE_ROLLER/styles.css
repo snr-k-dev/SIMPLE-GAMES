@@ -2,7 +2,8 @@ body{
     margin:0px;
     background-color:tomato;
     color:black;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:bold;
 }
 
 #container{
@@ -17,4 +18,25 @@ hr{
     background:linear-gradient(to right ,transparent, black ,transparent);
     margin:20px 0px;
 
+}
+
+.buttons{
+    border:none;
+    cursor:pointer;
+    padding:3px 5px;
+    transition:0.25s;
+    background-color:rgb(155, 151, 151);
+    font-family: Helvetica, sans-serif;
+    font-weight:bold;
+    font-size:1.12em;
+}
+
+.buttons:hover{
+    background-color:lightgrey;
+    transform:scale(1.05);
+}
+
+.buttons:active{
+    transform:scale(0.9);
+    background-color: grey;
 }
