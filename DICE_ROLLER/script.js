@@ -18,3 +18,9 @@ rollButton.onclick=function(){
     imagesDiv.innerHTML=images.join('');
 
 }
+
+resetButton.onclick=function(){
+    inputTextBox.value=1;
+    resultDiv.textContent='';
+    imagesDiv.innerHTML='';
+}
