@@ -12,7 +12,12 @@ let running=true;
 
 inputTextBox.placeholder=`Input a number from ${minNumber} to ${maxNumber} `;
 
-submitButton.onclick=function(){
+submitButton.onclick=handleSubmit();
+inputTextBox.addEventListener('keydown', function(){
+    if (event.key==='Enter'){handleSubmit();}
+})
+
+function handleSubmit(){
     guess=inputTextBox.value;
     if (!guess.trim()){
         p1.textContent=`Please input a number`;
