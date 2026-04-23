@@ -8,11 +8,13 @@
 </head>
 <body>
     <div class="container">
+        <!--=================================================================-->
         <div class = "screen active" id="start-screen">
             <h1 id="startH1">QUIZ TIME</h1>
             <p id="startP1">Test your knowledge with these fun questions</p>
             <button id="startButton">START</button>
         </div>
+        <!--=================================================================-->
         <div class="screen" id="quiz-screen">
             <div id="quiz-header">
                 <h1 id="quizH1">QUESTION HERE</h1>
@@ -27,6 +29,15 @@
             <div class="progress-bar">
                 <div id="progress" class="progress"></div>
             </div>
+        </div>
+        <!--=================================================================-->
+        <div id="result-screen" class="screen">
+            <h1 id="result-h1">QUIZ RESULTS</h1>
+            <div class="result-info">
+                <p id="resultP1">You scored <span id='final-result'>1</span> out of <span id='max-score'>5</span></p>
+                <div id="result-message">GOOD JOB</div>
+            </div>
+            <button id="result-button">RESTART QUIZ</button>
         </div>
     </div>
     <script src="script.js"></script>
