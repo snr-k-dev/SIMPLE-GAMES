@@ -1,7 +1,11 @@
+//START SCREEN
 const startScreen = document.getElementById("start-screen");
+const startButton = document.getElementById("start-btn");
+startButton.addEventListener('click',startQuiz);
+
+//QUIZ SCREEN
 const quizScreen = document.getElementById("quiz-screen");
 const resultScreen = document.getElementById("result-screen");
-const startButton = document.getElementById("start-btn");
 const questionText = document.getElementById("question-text");
 const answersContainer = document.getElementById("answers-container");
 const currentQuestionSpan = document.getElementById("current-question");
