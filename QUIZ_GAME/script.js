@@ -28,7 +28,57 @@ let answerDisabled = false;
 
 
 function showQuestion(){
-    startScreen.classList.remove('active');
+
+    answerDisabled = false;
+
+    const currentQuestion = quizQuestions[currentQuestionIndex];//getting question
+    questionText.textContent = currentQuestion.question;//showing the question
+    currentQuestion.answers.forEach(answer => {
+        const button = document.createElement('button');
+        button.textContent = answer.text;
+        button.classList.add('answer-btn');
+        button.addEventListener('click',selectAnswer);
+        button.dataset.correct = answer.correct;
+        answersContainer.appendChild(button);
+    })//getting the answer buttons
+    //progress bar
+    const progressPercent = (currentQuestionIndex/quizQuestions.length) * 100;
+    progressBar.style.width = progressPercent + '%';
+}
+
+function selectAnswer(event){
+    if (answerDisabled){
+        return
+    }
+    answerDisabled = true;
+
+    const selectedButton = event.target;
+    const isCorrect = selectedButton.dataset.correct === 'true';
+
+    Array.from(answersContainer.children).forEach(button => {
+        if (button.dataset.correct === 'true'){
+            button.classList.add('correct');
+        }
+        else if (button == selectedButton){
+            button.classList.add('incorrect');
+        }
+    })
+
+    if (isCorrect){
+        score++;
+        scoreSpan.textContent = score;
+    }
+
+    setTimeout(() =>{
+        currentQuestionIndex++;
+        if (currentQuestionIndex< quizQuestions.length){
+            showQuestion();
+        }
+        else{
+            showResults();
+        }} ,1000
+    )
+
 }
 //RESULT SCREEN
 const resultScreen = document.getElementById("result-screen");
@@ -36,6 +86,10 @@ const finalScoreSpan = document.getElementById("final-score");
 const resultMessage = document.getElementById("result-message");
 const restartButton = document.getElementById("restart-btn");
 const maxScoreSpan = document.getElementById("max-score");
+
+function showResults(){
+
+}
 
 const quizQuestions = [
   {
